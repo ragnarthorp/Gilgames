@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gilgames-kviða | Allar 10 töflurnar</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header>
+    <div class="cuneiform-decor">𒀭 𒈗𒂵</div>
+    <h1>Gilgames-kviða</h1>
+    <p>Leirtöflurnar endursagðar í stafrænu formi</p>
+  </header>
+
+  <main>
+
+    <section id="overview-section">
+
+      <section class="overview-block">
+        <h2>Persónur</h2>
+        <div id="character-cards"></div>
+      </section>
+
+      <section class="overview-block">
+        <h2>Staðir</h2>
+        <div id="place-cards"></div>
+      </section>
+
+    </section>
+
+    <section id="story-container"></section>
+
+  </main>
+
+  <footer>
+    <p>Byggt á endursögn Gilgames-kviðu • Uppfært 2026</p>
+  </footer>
+
+  <script>
+   const saga = {
+  "titill": "Gilgames-kviða",
+  "tegund": "Epískt ljóð",
+  "uppruni": "Súmer/Mesópótamía",
+  "kaflar": [
+    {
+      "id": 1,
+      "titill": "Harðstjórinn í Úrúk",
+      "stada": "Úrúk",
+      "meginþema": "Vald og kúgun",
+      "personur": ["Gilgames"],
+      "lykilatburðir": [
+        "Lýsing á styrkleika Gilgamesar og múrum Úrúk.",
+        "Konungurinn kúgar þegna sína og nýtir sér 'rétt fyrstu nætur'.",
+        "Fólkið ákallar guðina um hjálp gegn ofríkinu."
+      ]
+    },
+    {
+      "id": 2,
+      "titill": "Sköpun Enkídú",
+      "stada": "Náttúran",
+      "meginþema": "Náttúra vs. menning",
+      "personur": ["Enkídú", "Shamhat", "Aruru"],
+      "lykilatburðir": [
+        "Aruru skapar Enkídú úr leir til að mæta Gilgames.",
+        "Shamhat temur Enkídú og kennir honum mannlega siði.",
+        "Enkídú missir tengsl sín við dýrin en öðlast vitsmuni."
+      ]
+    },
+    {
+      "id": 3,
+      "titill": "Bræðralag hannað í bardaga",
+      "stada": "Úrúk",
+      "meginþema": "Vinátta",
+      "personur": ["Gilgames", "Enkídú"],
+      "lykilatburðir": [
+        "Enkídú mætir Gilgames til að stöðva yfirgang hans.",
+        "Einvígi sem endar með gagnkvæmri virðingu.",
+        "Þeir verða nánir vinir."
+      ]
+    },
+    {
+      "id": 4,
+      "titill": "Húmbaba og Sedrusskógurinn",
+      "stada": "Sedrusskógurinn",
+      "meginþema": "Metnaður og orðspor",
+      "personur": ["Gilgames", "Enkídú", "Húmbaba", "Shamasj"],
+      "lykilatburðir": [
+        "Gilgames ákveður að vinna frægð með því að drepa Húmbaba.",
+        "Shamasj hjálpar þeim í bardaganum.",
+        "Húmbaba leggur bölvun áður en hann deyr."
+      ]
+    },
+    {
+      "id": 5,
+      "titill": "Reiði Ístar",
+      "stada": "Úrúk",
+      "meginþema": "Hroki og guðleg hefnd",
+      "personur": ["Gilgames", "Enkídú", "Ístar", "Anú"],
+      "lykilatburðir": [
+        "Gilgames hafnar Ístar með harðorðum hætti.",
+        "Ístar fær Anú til að senda Himnaoxann.",
+        "Vinirnir drepa oxann og reita guðina til reiði."
+      ]
+    },
+    {
+      "id": 6,
+      "titill": "Dauði Enkídú",
+      "stada": "Úrúk",
+      "meginþema": "Dauðleiki og sorg",
+      "personur": ["Enkídú", "Gilgames"],
+      "lykilatburðir": [
+        "Guðirnir ákveða að Enkídú verði að deyja.",
+        "Hann veikist og deyr eftir tólf daga.",
+        "Gilgames verður niðurbrotinn og óttast dauðann."
+      ]
+    },
+    {
+      "id": 7,
+      "titill": "Leitin að ódauðleika",
+      "stada": "Heimsendir",
+      "meginþema": "Ekkert líf varir að eilífu",
+      "personur": ["Gilgames", "Sidúrí", "Úrsjanabí"],
+      "lykilatburðir": [
+        "Gilgames leggur af stað í leit að eilífu lífi.",
+        "Sidúrí ráðleggur honum að njóta lífsins.",
+        "Hann ferðast yfir Dauðahafið."
+      ]
+    },
+    {
+      "id": 8,
+      "titill": "Sagan af syndaflóðinu",
+      "stada": "Dilmun",
+      "meginþema": "Saga og viska",
+      "personur": ["Útnapistím", "Gilgames"],
+      "lykilatburðir": [
+        "Útnapistím segir frá flóðinu mikla.",
+        "Gilgames fellur á vökutilrauninni.",
+        "Hann fær vísbendingu um jurt æskunnar."
+      ]
+    },
+    {
+      "id": 9,
+      "titill": "Jurtin týnist",
+      "stada": "Á leiðinni heim",
+      "meginþema": "Vonbrigði og örlög",
+      "personur": ["Gilgames", "Snákurinn"],
+      "lykilatburðir": [
+        "Gilgames finnur jurt æskunnar.",
+        "Snákur stelur jurtinni á meðan hann baðar sig.",
+        "Vonin um eilíft líf hverfur."
+      ]
+    },
+    {
+      "id": 10,
+      "titill": "Heimkoma til Úrúk",
+      "stada": "Úrúk",
+      "meginþema": "Sættir og arfleifð",
+      "personur": ["Gilgames", "Úrsjanabí"],
+      "lykilatburðir": [
+        "Gilgames snýr heim breyttur maður.",
+        "Hann sýnir borgarmúrana.",
+        "Hann skilur að verk hans eru raunverulegur ódauðleiki."
+      ]
+    }
+  ]
+};
+  </script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    renderStory(saga);
+    buildCharacterCards(saga);
+    buildPlaceCards(saga);
+  });
+
+  function renderStory(saga) {
+    const container = document.getElementById("story-container");
+
+    saga.kaflar.forEach(kafli => {
+      const tablet = document.createElement("section");
+      tablet.className = "tablet";
+
+      tablet.innerHTML = `
+        <div class="meta-box">Leirtafla ${kafli.id} • ${kafli.stada}</div>
+        <h2>${kafli.titill}</h2>
+        <p class="theme-box"><strong>Meginþema:</strong> ${kafli.meginþema}</p>
+        <p class="people-box"><strong>Persónur:</strong> ${kafli.personur.join(", ")}</p>
+      `;
+
+      kafli.lykilatburðir.forEach((texti, index) => {
+        tablet.innerHTML += `
+          <details class="event-item">
+            <summary>Atburður ${index + 1}</summary>
+            <div class="details-content">${texti}</div>
+          </details>
+        `;
+      });
+
+      container.appendChild(tablet);
+    });
+  }
+
+  function buildCharacterCards(saga) {
+    const container = document.getElementById("character-cards");
+    const map = {};
+
+    saga.kaflar.forEach(kafli => {
+      kafli.personur.forEach(persona => {
+        if (!map[persona]) {
+          map[persona] = {
+            kaflar: [],
+            þemu: new Set(),
+            stadir: new Set()
+          };
+        }
+
+        map[persona].kaflar.push(kafli.titill);
+        map[persona].þemu.add(kafli.meginþema);
+        map[persona].stadir.add(kafli.stada);
+      });
+    });
+
+    Object.entries(map).forEach(([nafn, data]) => {
+      container.innerHTML += `
+        <article class="info-card">
+          <h3>${nafn}</h3>
+          <p><strong>Kaflar:</strong> ${data.kaflar.join(", ")}</p>
+          <p><strong>Þemu:</strong> ${[...data.þemu].join(", ")}</p>
+          <p><strong>Staðir:</strong> ${[...data.stadir].join(", ")}</p>
+        </article>
+      `;
+    });
+  }
+
+  function buildPlaceCards(saga) {
+    const container = document.getElementById("place-cards");
+    const map = {};
+
+    saga.kaflar.forEach(kafli => {
+      if (!map[kafli.stada]) {
+        map[kafli.stada] = {
+          kaflar: [],
+          personur: new Set(),
+          þemu: new Set()
+        };
+      }
+
+      map[kafli.stada].kaflar.push(kafli.titill);
+      kafli.personur.forEach(p => map[kafli.stada].personur.add(p));
+      map[kafli.stada].þemu.add(kafli.meginþema);
+    });
+
+    Object.entries(map).forEach(([stadur, data]) => {
+      container.innerHTML += `
+        <article class="info-card">
+          <h3>${stadur}</h3>
+          <p><strong>Kaflar:</strong> ${data.kaflar.join(", ")}</p>
+          <p><strong>Persónur:</strong> ${[...data.personur].join(", ")}</p>
+          <p><strong>Þemu:</strong> ${[...data.þemu].join(", ")}</p>
+        </article>
+      `;
+    });
+  }
+</script>
+</body>
+</html>

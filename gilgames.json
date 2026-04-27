@@ -1,0 +1,127 @@
+{
+  "titill": "Gilgames-kviða",
+  "tegund": "Epískt ljóð",
+  "uppruni": "Súmer/Mesópótamía",
+  "kaflar": [
+    {
+      "id": 1,
+      "titill": "Harðstjórinn í Úrúk",
+      "stada": "Úrúk",
+      "meginþema": "Vald og kúgun",
+      "personur": ["Gilgames"],
+      "lykilatburðir": [
+        "Lýsing á styrkleika Gilgamesar og múrum Úrúk.",
+        "Konungurinn kúgar þegna sína og nýtir sér 'rétt fyrstu nætur'.",
+        "Fólkið ákallar guðina um hjálp gegn ofríkinu."
+      ]
+    },
+    {
+      "id": 2,
+      "titill": "Sköpun Enkídú",
+      "stada": "Náttúran",
+      "meginþema": "Náttúra vs. menning",
+      "personur": ["Enkídú", "Shamhat", "Aruru"],
+      "lykilatburðir": [
+        "Aruru skapar Enkídú úr leir til að mæta Gilgames.",
+        "Shamhat temur Enkídú og kennir honum mannlega siði.",
+        "Enkídú missir tengsl sín við dýrin en öðlast vitsmuni."
+      ]
+    },
+    {
+      "id": 3,
+      "titill": "Bræðralag hannað í bardaga",
+      "stada": "Úrúk",
+      "meginþema": "Vinátta",
+      "personur": ["Gilgames", "Enkídú"],
+      "lykilatburðir": [
+        "Enkídú mætir Gilgames til að stöðva yfirgang hans.",
+        "Einvígi sem endar með gagnkvæmri virðingu.",
+        "Þeir verða nánir vinir."
+      ]
+    },
+    {
+      "id": 4,
+      "titill": "Húmbaba og Sedrusskógurinn",
+      "stada": "Sedrusskógurinn",
+      "meginþema": "Metnaður og orðspor",
+      "personur": ["Gilgames", "Enkídú", "Húmbaba", "Shamasj"],
+      "lykilatburðir": [
+        "Gilgames ákveður að vinna frægð með því að drepa Húmbaba.",
+        "Shamasj hjálpar þeim í bardaganum.",
+        "Húmbaba leggur bölvun áður en hann deyr."
+      ]
+    },
+    {
+      "id": 5,
+      "titill": "Reiði Ístar",
+      "stada": "Úrúk",
+      "meginþema": "Hroki og guðleg hefnd",
+      "personur": ["Gilgames", "Enkídú", "Ístar", "Anú"],
+      "lykilatburðir": [
+        "Gilgames hafnar Ístar með harðorðum hætti.",
+        "Ístar fær Anú til að senda Himnaoxann.",
+        "Vinirnir drepa oxann og reita guðina til reiði."
+      ]
+    },
+    {
+      "id": 6,
+      "titill": "Dauði Enkídú",
+      "stada": "Úrúk",
+      "meginþema": "Dauðleiki og sorg",
+      "personur": ["Enkídú", "Gilgames"],
+      "lykilatburðir": [
+        "Guðirnir ákveða að Enkídú verði að deyja.",
+        "Hann veikist og deyr eftir tólf daga.",
+        "Gilgames verður niðurbrotinn og óttast dauðann."
+      ]
+    },
+    {
+      "id": 7,
+      "titill": "Leitin að ódauðleika",
+      "stada": "Heimsendir",
+      "meginþema": "Ekkert líf varir að eilífu",
+      "personur": ["Gilgames", "Sidúrí", "Úrsjanabí"],
+      "lykilatburðir": [
+        "Gilgames leggur af stað í leit að eilífu lífi.",
+        "Sidúrí ráðleggur honum að njóta lífsins.",
+        "Hann ferðast yfir Dauðahafið."
+      ]
+    },
+    {
+      "id": 8,
+      "titill": "Sagan af syndaflóðinu",
+      "stada": "Dilmun",
+      "meginþema": "Saga og viska",
+      "personur": ["Útnapistím", "Gilgames"],
+      "lykilatburðir": [
+        "Útnapistím segir frá flóðinu mikla.",
+        "Gilgames fellur á vökutilrauninni.",
+        "Hann fær vísbendingu um jurt æskunnar."
+      ]
+    },
+    {
+      "id": 9,
+      "titill": "Jurtin týnist",
+      "stada": "Á leiðinni heim",
+      "meginþema": "Vonbrigði og örlög",
+      "personur": ["Gilgames", "Snákurinn"],
+      "lykilatburðir": [
+        "Gilgames finnur jurt æskunnar.",
+        "Snákur stelur jurtinni á meðan hann baðar sig.",
+        "Vonin um eilíft líf hverfur."
+      ]
+    },
+    {
+      "id": 10,
+      "titill": "Heimkoma til Úrúk",
+      "stada": "Úrúk",
+      "meginþema": "Sættir og arfleifð",
+      "personur": ["Gilgames", "Úrsjanabí"],
+      "lykilatburðir": [
+        "Gilgames snýr heim breyttur maður.",
+        "Hann sýnir borgarmúrana.",
+        "Hann skilur að verk hans eru raunverulegur ódauðleiki."
+      ]
+    }
+  ]
+}
